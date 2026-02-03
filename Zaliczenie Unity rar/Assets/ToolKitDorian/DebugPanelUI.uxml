@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement style="padding: 10px; height: 144px; flex-direction: row; background-color: rgba(255, 255, 255, 0);" />
+    <ui:Label name="SelectedBoxLabel" text="Selected Box: None" style="height: 40px; white-space: pre; text-overflow: clip; -unity-text-align: upper-center; border-left-color: rgb(255, 0, 0); border-right-color: rgb(255, 0, 0); border-top-color: rgb(255, 0, 0); border-bottom-color: rgb(255, 0, 0); background-color: rgba(255, 255, 255, 0); width: 473px; color: rgb(255, 0, 0); font-size: 50px;" />
+</ui:UXML>
